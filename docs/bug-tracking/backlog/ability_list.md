@@ -1,6 +1,6 @@
 # advent
 - acolyte 
-  - refill antimatter - FIXED (priority) - prioritize capitals, ignore crippled
+  - refill antimatter - FIXED (priority) - prioritize capitals, ignore crippled    TODO - do not target other acolytes (AM research can break threshold)
 - guardian
   - shield projection - WONTFIX (no issues)
   - renew - prioritization - WONTFIX (no issues)
@@ -35,9 +35,11 @@
   - domination - FIXED (prio) - prioritize combat cruisers, don't use if target hull damaged
   - malice - FIXED (aoe, overlap) - cast only if at least 5 targets would be hit
 - oblivia
-  - psikinetic blast
-  - subsume energy
-  - stasis beam - prio
+  - psikinetic blast - WONTFIX (no issues)
+  - subsume energy - WONTFIX (no issues)
+    - TODO - consider checking if target has sufficient antimatter to steal? or if they have energy weapons specifically?
+    - TODO - consider aoe targeting - minimum number of targets
+  - stasis beam - WONTFIX (no issues)
 - justicia
   - judgement - prio
   - reinvigorate - overlap?
@@ -46,8 +48,11 @@
   - chastic burst - prio
   - purification - prio / thresholds
 - coronata
-  - unity mass - prio
-  - subjugation
+  - unity mass - FIXED (filter, priority) - do not target subcaps, prioritize titans, supercaps, starbases, then caps, then defensive structures
+    - TODO check if formation is not broken
+    - TODO - titan ignores enemy supercaps or titans, even for unity mass prioritization, unit targeting priorities and "attack_target_type_group.uniforms" may need reviewing
+  - subjugation - WONTFIX (no issues)
+  - repossession - WONTFIX (no issues)
 - transcencia
   - meteor storm
 - deliverance engine
@@ -89,6 +94,7 @@
 - sova
   - missile battery - FIXED (filter) - target on itself  , avoid targeting on e.g. scouts
   - mass production - FIXED (overlap, filter) - don't overlap casts, fix trigger on starbase/takadaran/sova building
+    - TODO bug - unit_factory ASSERT(!_this_unit->is_structure())
   - rapid manufacturing - FIXED (trigger) - avoid targeting on e.g. scouts
 - akkan
   - inspiring broadcast - WONTFIX (no issues)

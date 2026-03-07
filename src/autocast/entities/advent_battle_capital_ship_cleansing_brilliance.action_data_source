@@ -14,10 +14,9 @@
                 "enemy"
             ],
             "constraints": [
-                {
-                    "constraint_type": "is_always_a_threat"
-                }
-            ]
+            {
+                "constraint_type": "is_always_a_threat"
+            }]
         }
     },
     {
@@ -31,10 +30,9 @@
                 "enemy"
             ],
             "constraints": [
-                {
-                    "constraint_type": "is_always_a_threat"
-                }
-            ]
+            {
+                "constraint_type": "is_always_a_threat"
+            }]
         }
     },
     {
