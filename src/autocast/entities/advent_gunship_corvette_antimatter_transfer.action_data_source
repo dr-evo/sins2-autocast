@@ -81,6 +81,14 @@
             },
             {
                 "constraint_type": "not_self"
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "advent_gunship_corvette"
+                }
             }]
         }
     }],
