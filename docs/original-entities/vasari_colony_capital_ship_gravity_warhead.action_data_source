@@ -10,6 +10,7 @@
                 "capital_ship",
                 "cruiser",
                 "frigate",
+                "starbase",
                 "super_capital_ship",
                 "titan"
             ],
@@ -19,6 +20,9 @@
             "constraints": [
             {
                 "constraint_type": "is_always_a_threat"
+            },
+            {
+                "constraint_type": "can_ever_hyperspace"
             }]
         }
     },
@@ -31,6 +35,7 @@
                 "corvette",
                 "cruiser",
                 "frigate",
+                "starbase",
                 "super_capital_ship",
                 "titan"
             ],

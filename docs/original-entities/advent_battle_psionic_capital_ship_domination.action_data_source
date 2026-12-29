@@ -12,7 +12,16 @@
                 "frigate"
             ],
             "ownerships": [
-                "enemy"]
+                "enemy"
+            ],
+            "constraints": [
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "is_structure_builder"
+                }
+            }]
         }
     },
     {
@@ -25,7 +34,16 @@
                 "frigate"
             ],
             "ownerships": [
-                "enemy"]
+                "enemy"
+            ],
+            "constraints": [
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "is_structure_builder"
+                }
+            }]
         }
     }],
     "action_values": [

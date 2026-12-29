@@ -55,6 +55,7 @@
                 "capital_ship",
                 "cruiser",
                 "frigate",
+                "starbase",
                 "structure",
                 "super_capital_ship",
                 "titan"
