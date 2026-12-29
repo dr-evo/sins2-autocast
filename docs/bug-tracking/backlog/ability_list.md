@@ -11,7 +11,7 @@
   - ruthlessness - WONTFIX (aoe) - can't check if there are ships around current weapon target 
 - radiance
   - detonate antimatter - FIXED (filter, overlap) - target only capitals, ignore crippled, ignore ships below burnable antimatter, ignore already affected ships
-  - animosity - FIXED (overlap, priority, trigger) - targets at least 5 targets, does not cast if another animosity active in area, do not cast if low on shields or hull
+  - animosity - FIXED (overlap, priority, trigger) - does not cast if another animosity active in area, do not cast if low on shields or hull
   - cleansing brilliance - FIXED (aoe, priority) - prioritize capitals with frigates in radius, then just caps, ignore frigates, stacks - no overlap check required
 - progenitor
   - shield regeneration - WONTFIX (no issues)
@@ -167,7 +167,7 @@
   - repair cloud - WONTFIX (no issues)
   - replicate forces - FIXED (priority, filter) - doesn't target non-combatants
 - antorak marauder
-  - phase out hull - WONTFIX (adopted 1.6 vanilla logic - targets enemy caps over level 5 or channeling, AI only saves their own cap ships)
+  - phase out hull - WONTFIX (adopted 1.6 vanilla logic - targets enemy caps over level 5 or channeling, AI only saves their own cap ships - TODO consider rework)
   - sabotage - FIXED (overlap) - exclude already affected entities
   - phase restoration - WONTFIX (no issues)
 - vulkoras desolator

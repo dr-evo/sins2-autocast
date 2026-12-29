@@ -24,6 +24,24 @@
         }
     },
     {
+        "target_filter_id": "cleansing_brilliance_auto_cast_radius_target_filter",
+        "target_filter":
+        {
+            "unit_types": [
+                "corvette",
+                "cruiser",
+                "frigate"
+            ],
+            "ownerships": [
+                "enemy"
+            ],
+            "constraints": [
+            {
+                "constraint_type": "is_always_a_threat"
+            }]
+        }
+    },
+    {
         "target_filter_id": "cleansing_brilliance_spread_target_filter",
         "target_filter":
         {
@@ -137,6 +155,13 @@
         "action_value":
         {
             "values": [8000.0]
+        }
+    },
+    {
+        "action_value_id": "cleansing_brilliance_auto_cast_target_count_value",
+        "action_value":
+        {
+            "values": [20.0]
         }
     }]
 }

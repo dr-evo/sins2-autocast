@@ -58,7 +58,7 @@
                   },
                   "radius_value": "cleansing_brilliance_radius_value",
                   "target_filter_id": "cleansing_brilliance_auto_cast_aoe_target_filter",
-                  "target_count_value": "cleansing_brilliance_autocast_minimum_targets_value"
+                  "target_count_value": "cleansing_brilliance_auto_cast_target_count_value"
                 }
             },
             {
@@ -73,7 +73,7 @@
                     },
                     "radius_value": "cleansing_brilliance_radius_value",
                     "target_filter_id": "cleansing_brilliance_spread_target_filter",
-                    "target_count_value": "cleansing_brilliance_autocast_minimum_targets_value"
+                    "target_count_value": "cleansing_brilliance_auto_cast_target_count_value"
                 }
             }]
         }

@@ -113,5 +113,12 @@
         {
             "values": [6500.0, 6500.0, 6500.0]
         }
+    },
+    {
+        "action_value_id": "animosity_auto_cast_target_count_value",
+        "action_value":
+        {
+            "values": [10.0, 10.0, 10.0]
+        }
     }]
 }
