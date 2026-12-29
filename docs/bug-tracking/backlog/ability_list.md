@@ -1,4 +1,6 @@
-# advent
+# 1 Advent
+
+## 1.1 Subcaps
 - acolyte 
   - refill antimatter - FIXED (priority) - prioritize capitals, ignore crippled    TODO - do not target other acolytes (AM research can break threshold)
 - guardian
@@ -9,6 +11,8 @@
   - nullify - FIXED (priority, filter) - use only on capitals, don't target ships below 70 antimatter, ignore crippled
 - crusader
   - ruthlessness - WONTFIX (aoe) - can't check if there are ships around current weapon target 
+
+## 1.2 Caps
 - radiance
   - detonate antimatter - FIXED (filter, overlap) - target only capitals, ignore crippled, ignore ships below burnable antimatter, ignore already affected ships
   - animosity - FIXED (overlap, priority, trigger) - does not cast if another animosity active in area, do not cast if low on shields or hull
@@ -53,8 +57,11 @@
     - TODO - titan ignores enemy supercaps or titans, even for unity mass prioritization, unit targeting priorities and "attack_target_type_group.uniforms" may need reviewing
   - subjugation - WONTFIX (no issues)
   - repossession - WONTFIX (no issues)
+
+## 1.3 Structures
 - transcencia
   - meteor storm
+  - psionic shield
 - deliverance engine
   - culture deliverance - autocast default?
   - dominating deliverance 
@@ -64,17 +71,23 @@
   - recharge shields
 - factory
   - repair
-- items    
-  - plasma nova - overlap - FIXED
-  - antimatter pod - dont use too soon
-  - shield booster
-  - harmony circuit - filter - FIXED, target advent ships only
-  - structural force fields
-  - votary siphon
-  - consecration inducer
+- laser defense platform
+  - psionic burst
+
+## 1.4 Items
+- plasma nova - overlap - FIXED
+- antimatter pod - dont use too soon
+- shield booster
+- harmony circuit - filter - FIXED, target advent ships only
+- structural force fields
+- votary siphon
+- consecration inducer
 
 
-# TEC
+
+# 2 TEC
+
+## 2.1 Subcaps
 - kalev
   - coil shock - FIXED (priority, aoe) - prioritize capitals, have at least 3 chain targets
 - hoshiko
@@ -85,6 +98,8 @@
   - breaker missile - WONTFIX (no issues)
 - ogrov
   - torpedo targeting override - WONTFIX (no issues)
+
+## 2.2 Caps
 - kol
   - beam - WONTFIX (no issues)
   - fusillade - FIXED (trigger) - only trigger if threats are around (ignore e.g. scouts)
@@ -129,29 +144,45 @@
   - piercing shot - prio
   - explosive shot
   - novalith
+
+## 2.3 Structures
 - argonev
   - safety override
   - docking boons - prio, condition
+  - flak field
 - novalith
   - fire novalith
 - repair platform
   - repair
-- items    
-  - rad bomb 
-    - WONTFIX (aoe) - can't be fixed on position targeted abilities
-    - FIXED (trigger) - only use if weapon has target (avoid breaking formation)
-  - flak - FIXED (overlap)
-  - autorepair
-  - autoloader
-  - hull repair
-  - volatile accelerants
-  - pirate base
+- autocannon defense platform
+  - flechette burst
+- gauss defense platform
+  - meson bolt
+- hangar
+  - enhanced production
 
-# vasari
+## 2.4 Items
+- rad bomb 
+  - WONTFIX (aoe) - can't be fixed on position targeted abilities
+  - FIXED (trigger) - only use if weapon has target (avoid breaking formation)
+- flak - FIXED (overlap)
+- autorepair
+- autoloader
+- hull repair
+- volatile accelerants
+- pirate base
+
+
+
+# 3 Vasari
+
+## 3.1 Subcaps
 - kanrak assailant
   - charged phase missile - WONTFIX (no issues)
 - overseer
   - intimidating presence - WONTFIX (no issues)
+
+## 3.2 Caps
 - kortul devastator
   - power surge - FIXED (trigger) - only trigger if threats are around (ignore e.g. scouts)
   - jam weapons - WONTFIX (no issues)
@@ -190,19 +221,114 @@
 - vorastra
   - micro phase jump
   - the maw
+
+## 3.3 Structures
 - orkulus
   - debris reintegration - FIXED (autocast) - casts if missing armor and was damaged recently
+  - unstable wave cannons
+  - charged phase missile salvo
 - regeneration bay
   - repair
-- items
-  - repair nanites
-  - recharger nanites
-  - attack nanites
-  - regenerative armor
-  - phase shield
-  - strike craft / missile anchor slow thingy
-  - dark fleet beacon
+- pulse gun defense
+  - phasic trap
 
 
-# other
+## 3.4 Items
+- repair nanites
+- recharger nanites
+- attack nanites
+- regenerative armor
+- phase shield
+- inertial anchor
+- dark fleet beacon
+
+
+
+# 4 Eidolon
+
+## 4.1 Subcaps
+- kaziel shade
+  - shadow bolt
+- nethril husk
+  - defiance
+- azgerin suppressor
+  - defiance
+- akeniel geist
+  - splicing
+- anzarien corruptor
+  - inflict corruption
+  - purge corruption
+- nalazhin defiler
+  - accelerate entropy
+  - calcify
+- israthil silencer
+  - immolate
+
+## 4.2 Caps
+- thalkerin revenant
+  - dark shell
+  - predator instinct
+  - devour energy
+- izharien demiurge
+  - absolution
+  - vile presence
+  - corruption bomb
+- lakhaziel archon
+  - vortex missile salvo
+  - neural overcharge
+  - splice amalgams
+  - awaken amalgams
+- sazhirel annihilator
+  - infusion strike
+  - corruption shield
+  - hateful onslaught
+- kalizaeth profaner
+  - particle decay
+  - spatial lensing
+  - mirror field
+  - confusion bolt
+- anrakhazh scion
+  - entropic beam
+  - phasic wave
+  - continuity field
+- zhaltharien anathema
+  - overpower
+  - oblation
+  - phasic breach
+  - madness shroud
+
+## 4.3 Structures
+- support defense platform
+    - revivify
+- shock cannon defense platform
+    - maddening pulse
+- iskazhral epitaph
+    - consumption matrix
+
+## 4.4 Items
+- amalgam penitents
+- safeguard device
+- stigmata projector
+- dissipation field
+- celerity catalyzer
+
+
+
+# 5 Other / Neutral
+- cielo command cruiser
+  - embolden
+  - designate target
+- kodiak medium cruiser
+  - intercept
+- pirate galleon
+  - pillage
+  - twin ion bolt
+  - redline navigation - WONTFIX (no autocast)
+  - mag blast torpedo salvo
+- ancient starbase
+  - shield leech
+  - antimatter pulse wave
+  - singularity portal
 - boarding crew - FIXED (prio, filter) - prioritize combat cruisers, don't use if target hull damaged
+- frenzy circuit
+- weapon symbiote
