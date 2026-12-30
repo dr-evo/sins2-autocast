@@ -150,6 +150,7 @@
   - safety override
   - docking boons - prio, condition
   - flak field
+  - ion torpedo barrage
 - novalith
   - fire novalith
 - repair platform

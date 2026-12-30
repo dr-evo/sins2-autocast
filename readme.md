@@ -3,7 +3,7 @@ Community autocast enhancements for vanilla.
 Modifies simulation - all players in multiplayer must have this mod.
 May affect save games - games saved with this mod may not be loadable without it (due to a marker buff for animosity used to prioritize vengeance).
 
-Built for patch 1.53 (Hunt fer booty) , 2026-03-07+
+Built for patch 2.2.0 (ARES ascendant)
 
 
 # Features
@@ -12,15 +12,14 @@ Built for patch 1.53 (Hunt fer booty) , 2026-03-07+
 
 
 # Changelog
-- 2026-03-07 - 1.3.0 - work in progress, around 70% done , all caps and subcaps
+- 2026-12-30 1.4.0 - update for 2.2.0, add eidolon and 1.6 entities to backlog
+- 2026-03-07 1.3.0 - work in progress, around 70% done , all caps and subcaps
 
 
 # References
-- https://mod.io/g/sins2/m/vanilla-autocast-enhancements
-- https://discord.com/channels/266693357093257216/1441505924530569319/1441505924530569319
-- https://github.com/dr-evo/sins2-autocast
-- https://github.com/dr-evo/sins2-autocast/tree/master/docs/bug-tracking
-- https://github.com/dr-evo/sins2-autocast/tree/master/docs/patterns
+- [mod.io](https://mod.io/g/sins2/m/vanilla-autocast-enhancements)
+- [sins2 discord channel](https://discord.com/channels/266693357093257216/1441505924530569319/1441505924530569319)
+- [github](https://github.com/dr-evo/sins2-autocast)
 
 
 # Other autocast mods
@@ -32,4 +31,5 @@ Inspiration and identification of autocast issues:
 
 
 # Contact
-- discord: drevo#6922
+- discord: drevo#6922 
+- preferably use the discord channel for this mod in sins2 server linked above

@@ -1,9 +1,9 @@
 {
   "compatibility_version": 2,
   "display_name": "Vanilla autocast enhancements",
-  "display_version": "1.3.0",
+  "display_version": "1.4.0",
   "short_description": "Autocast enhancements for vanilla",
-  "long_description": "Autocast enhancements for vanilla. Modifies simulation - all players in multiplayer must have this mod. Built for patch 1.45.",
+  "long_description": "Autocast enhancements for vanilla. Modifies simulation - all players in multiplayer must have this mod. Built for patch 2.2.0.",
   "logos": {
     "large_logo": "picture.png",
     "small_logo": "picture.png"
