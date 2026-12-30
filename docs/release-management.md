@@ -34,6 +34,7 @@ All these have to be updated on each release
   - use changelog from [changelog](#3-changelog)
 - update mod profile description from [readme](/readme.md)
   - use intellij to export readme.md to html
+- test in game
 
 ## 6 Discord
 - create new post in [sins2 discord channel](https://discord.com/channels/266693357093257216/1441505924530569319/1441505924530569319) with 

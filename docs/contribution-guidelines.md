@@ -7,7 +7,9 @@ Basic guidelines for people wanting to contribute changes
 ## 2 Process
 
 ### 2.1 Read documentation first
-see [patterns readme](/docs/patterns/readme.md) for overview of autocast scripting works
+- see [patterns readme](/docs/patterns/readme.md) for overview of autocast scripting works
+- do not try to fix all possibilities, try to keep the logic simple, autocast should work in most common scenarios, not every single one
+- this mod is strictly intended to change autocast logic, it does NOT fix bugs or balance (those are best kept as separate mods)
 
 
 ### 2.2 Update ability backlog documentation
