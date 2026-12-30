@@ -26,6 +26,7 @@
   - shield blessing - FIXED (overlap) 
 - revelation
   - reverie - FIXED (priority) - prioritize capitals, ignore if no shields, ignore structures (you have quell), ignore noncombat and carriers
+    - TODO consider casting only if above 75 antimatter not to prevent casting of quell 
   - guidance - FIXED (priority) - ignore subcaps, ignore crippled, ignore ships with less than 20% antimatter
   - quell - WONTFIX (no issues) - TODO : consider overlap prevention
   - provoke hysteria - WONTFIX (no issues) , stacks - no overlap check needed

@@ -123,11 +123,12 @@ examples:
 ### 2.9 Consider performance
 - see [performance testing notes](/docs/performance-testing.md)
 - too many complex conditions can negatively impact game performance
-- keep it simple
+- keep it simple - ideally the changes may be integrated to base game itself
 
 ### 2.10 Contributing
+- coordinate on discord to avoid double work
 - create your fork of [autocast](https://github.com/dr-evo/sins2-autocast)
 - create a branch
 - do your changes
-- [create a pull request](https://github.com/dr-evo/sins2-autocast/pulls)
+- [create a pull request](https://github.com/dr-evo/sins2-autocast/pulls) to `master`
 - DM on discord if necessary (see [readme](/readme.md#contact))
