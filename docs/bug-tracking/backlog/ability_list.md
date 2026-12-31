@@ -200,7 +200,7 @@
   - repair cloud - WONTFIX (no issues)
   - replicate forces - FIXED (priority, filter) - doesn't target non-combatants
 - antorak marauder
-  - phase out hull - WONTFIX (adopted 1.6 vanilla logic - targets enemy caps over level 5 or channeling, AI only saves their own cap ships - TODO consider rework)
+  - phase out hull - FIXED (filter, priority) - updated 1.6 vanilla logic - target own recently damaged ships below 50% hull without phase restoration, targets enemy caps over level 5 or channeling, not under fire or crippled, same behavior for AI
   - sabotage - FIXED (overlap) - exclude already affected entities
   - phase restoration - WONTFIX (no issues)
 - vulkoras desolator

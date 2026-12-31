@@ -3,7 +3,7 @@
     "level_count": 3,
     "target_filters": [
     {
-        "target_filter_id": "phase_out_hull_ai_only_auto_cast_target_filter",
+        "target_filter_id": "phase_out_hull_auto_cast_friendly_target_filter",
         "target_filter":
         {
             "unit_types": [
@@ -28,18 +28,26 @@
                     "buff": "vasari_marauder_capital_ship_phase_out_hull",
                     "include_pending_buffs": true
                 }
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "vasari_marauder_capital_ship_phase_restoration_trigger",
+                    "include_pending_buffs": true
+                }
+            },
+            {
+                "constraint_type": "has_recently_been_damaged"
             }]
         }
     },
     {
-        "target_filter_id": "phase_out_hull_auto_cast_target_filter",
+        "target_filter_id": "phase_out_hull_auto_cast_enemy_target_filter",
         "target_filter":
         {
             "unit_types": [
-                "capital_ship",
-                "cruiser",
-                "frigate",
-                "structure"
+                "capital_ship"
             ],
             "ownerships": [
                 "enemy"
@@ -67,6 +75,22 @@
                     "constraint_type": "has_buff",
                     "buff": "vasari_marauder_capital_ship_phase_out_hull",
                     "include_pending_buffs": true
+                }
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "has_recently_been_damaged"
+                }
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "has_missing_hull",
+                    "percentage_missing_threshold": 1,
+                    "include_crippled_hull_points": false
                 }
             }]
         }

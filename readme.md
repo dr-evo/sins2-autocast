@@ -12,6 +12,7 @@ Built for patch 2.2.0 (ARES ascendant)
 
 
 # Changelog
+- 2026-12-31 1.4.1 - re-add phase out hull
 - 2026-12-30 1.4.0 - update for 2.2.0, add eidolon and 1.6 entities to backlog
 - 2026-03-07 1.3.0 - work in progress, around 70% done , all caps and subcaps
 
