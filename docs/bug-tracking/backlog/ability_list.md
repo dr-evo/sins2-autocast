@@ -227,7 +227,6 @@
 ## 3.3 Structures
 - orkulus
   - debris reintegration - FIXED (autocast) - casts if missing armor and was damaged recently
-  - unstable wave cannons
   - charged phase missile salvo
 - regeneration bay
   - repair
@@ -331,6 +330,6 @@
   - shield leech
   - antimatter pulse wave
   - singularity portal
-- boarding crew - FIXED (prio, filter) - prioritize combat cruisers, don't use if target hull damaged
+- boarding crew - FIXED (prio, filter) - prioritize combat cruisers
 - frenzy circuit
 - weapon symbiote

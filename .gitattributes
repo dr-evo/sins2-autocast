@@ -1,2 +1,7 @@
-*.json linguist-detectable=true
+*.ability linguist-language=JSON linguist-detectable
+*.action_data_source linguist-language=JSON linguist-detectable
+*.buff linguist-language=JSON linguist-detectable
+*.entity_manifest linguist-language=JSON linguist-detectable
+*.uniforms linguist-language=JSON linguist-detectable
+
 docs/** linguist-documentation
