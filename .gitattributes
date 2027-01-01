@@ -5,3 +5,4 @@
 *.uniforms linguist-language=JSON linguist-detectable
 
 docs/** linguist-documentation
+src/** linguist-detectable
